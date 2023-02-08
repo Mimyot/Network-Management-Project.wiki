@@ -139,6 +139,12 @@ systemctl start nagios
 Head over to a browser on another workstation and head to:
 `“http://YOURIP/nagios”`
 
+Don’t forget to add port 80 permanently to the firewall
+```
+firewall-cmd --add-port=80/tcp –-permanent
+firewall-cmd —-reload
+```
+
 It will prompt with the login which we set the username to “nagiosadmin” and whatever you set the password to be, once signed in your dashboard will show “localhost” which is nmon01 that we installed the monitoring system onto.
 ![project1](https://user-images.githubusercontent.com/90065563/217652163-9e866f2a-f81a-470f-891f-7aeb464e6732.png)
 
