@@ -11,7 +11,6 @@ To have a secure mariadb installation run this command after the installations a
 mysql_secure_installation
 ```
 
-***
 
 Then enable the services with:
 ```
@@ -35,42 +34,36 @@ Then install the nagios core to this directory with (it is all one command)
 wget -O nagioscore.tar.gz https://github.com/NagiosEnterprises/nagioscore/archive/nagios-4.4.2.tar.gz
 ```
 
-***
 
 After that is completed extract the file with
 ```
 tar xzf nagioscore.tar.gz
 ```
 
-***
 
 Head back to your home directory with “cd /” as we are going to install unzip with
 ```
 yum install unzip
 ```
 
-***
 
 After that is done installing run head over to the following directory with:
 ```
 cd /tmp/nagioscore-nagios-4.4.2
 ```
 
-***
 
 Then to prepare the source code and configure the installer run:
 ```
 ./configure
 ```
 
-***
 
 Then compile the code with
 ```
 make all
 ```
 
-***
 
 Create a new user called nagios and add apache to the nagios group with
 ```
@@ -78,7 +71,6 @@ make install-groups-users
 usermod -a -G nagios apache
 ```
 
-***
 
 Then finally install the core with
 ```
