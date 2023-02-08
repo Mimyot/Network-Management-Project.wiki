@@ -166,7 +166,7 @@ It will prompt with the login which we set the username to “nagiosadmin” and
 Nagios, like all other software, has a list of pros and cons of use. 
 
 We found that the cons consisted of:
-* Not beginner friendly, complex thinking/troubleshooting skillz required
+* Not beginner-friendly, complex thinking/troubleshooting skills required
 * Slow refresh time for things that are being monitored 
 * Outdated
 * Confusing interface
@@ -174,7 +174,9 @@ We found that the cons consisted of:
 
 We found that the pros consisted of:
 * Relatively easy to install but can become confusing when adding systems to be monitored
-* Lots of options in regards to how you would like to monitor your systems
+* Lots of options in regard to how you would like to monitor your systems
 * Open source and free to use
 
 Overall, we would probably not recommend this software because there are definitely newer and better options out there. 
+
+***
