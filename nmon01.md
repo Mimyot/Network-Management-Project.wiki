@@ -7,3 +7,6 @@ yum install httpd mariadb-server php php-mysql
 ***
 
 To have a secure mariadb installation run this command after the installations are done
+```
+mysql_secure_installation
+```
