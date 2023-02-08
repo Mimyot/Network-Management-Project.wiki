@@ -169,7 +169,7 @@ We found that the cons consisted of:
 * Not beginner-friendly, complex thinking/troubleshooting skills required
 * Slow refresh time for things that are being monitored 
 * Outdated
-* Confusing interface
+* Confusing interface and excruciating configuration at times
 * Many features are not available In this free version of Nagios
 
 We found that the pros consisted of:
