@@ -3,3 +3,4 @@ In order to run nagios core on you system you must first run this command to ins
 ```
 yum install httpd mariadb-server php php-mysql
 ```
+To have a secure mariadb installation run this command after the installations are done
