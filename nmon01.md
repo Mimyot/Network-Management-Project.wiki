@@ -79,3 +79,63 @@ make install
 
 ***
 
+## Core Configuration
+These following commands need to be run to install the script to manage the service, add the sample configuration files, add the external command file, and the Apache web server config files
+```
+make install-daemoninit
+make install-config
+make install-commandmode
+make install-webconf
+```
+
+Once these installs are complete head back to the home directory and restart httpd with
+```
+systemctl restart httpd
+```
+
+***
+
+Now we are going to create the nagiosadmin user that we use later to sign into the monitoring system
+```
+htpasswd -c /usr/local/nagios/etc/htpasswd.users nagiosadmin
+```
+
+The following plugins also need to be installed as well with (this is also all one command)
+```
+yum install gcc glibc glibc-common make gettext automake autoconf wget openssl-devel net-snmp net-snmp-utils epel-release perl-Net-SNMP
+```
+
+***
+
+Head back over to the tmp directory where we will extract the plugins using the following command (also all one command)
+```
+wget --no-check-certificate -O nagios-plugins.tar.gz https://github.com/nagios-plugins/nagios-plugins/archive/release-2.2.1.tar.gz
+```
+
+Then extract the files with 
+```
+tar zxf nagios-plugins.tar.gz
+```
+
+After that is completed head over to the plugins directory with 
+```
+cd /tmp/nagios-plugins-release-2.2.1/
+```
+
+Then run the following commands to finish up the installation
+```
+./tools/setup
+./configure
+make
+make install
+```
+
+We are all done with installing nagios core onto the system, start the service with 
+```
+systemctl start nagios
+```
+
+***
+
+
+
