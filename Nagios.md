@@ -139,7 +139,7 @@ systemctl start nagios
 Head over to a browser on another workstation and head to:
 `“http://YOURIP/nagios”`
 
-Don’t forget to add port 80 permanently to the firewall
+__Don’t forget to add port 80 permanently to the firewall
 ```
 firewall-cmd --add-port=80/tcp –-permanent
 firewall-cmd —-reload
